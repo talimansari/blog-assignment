@@ -9,6 +9,7 @@ export default async function PostsPage() {
 
   // Map with id and user name
   const usersMap = Object.fromEntries(users.map((u) => [u.id, u.name]));
+  
 
   return (
     <main className="p-6 max-w-6xl mx-auto">

@@ -11,13 +11,49 @@ export default function Header() {
         </h1>
         <ul className="flex gap-6">
           <li>
-            <Link href="/" className="hover:underline">Home</Link>
+            <Link href="/" className="hover:underline">
+              Home
+            </Link>
           </li>
           <li>
-            <Link href="/posts" className="hover:underline">Posts</Link>
+            <Link href="/posts" className="hover:underline">
+              Posts
+            </Link>
           </li>
           <li>
-            <Link href="/users" className="hover:underline">Users</Link>
+            <Link href="/users" className="hover:underline">
+              Users
+            </Link>
+          </li>
+          <li>
+            <Link href="/counter" className="hover:underline">
+              Counter
+            </Link>
+          </li>
+          <li>
+            <Link href="/form" className="hover:underline">
+              Form
+            </Link>
+          </li>
+          <li>
+            <Link href="/prop-page" className="hover:underline">
+              Prop
+            </Link>
+          </li>
+          <li>
+            <Link href="/toggle" className="hover:underline">
+              Toggle theme
+            </Link>
+          </li>
+          <li>
+            <Link href="/todo" className="hover:underline">
+              Todo
+            </Link>
+          </li>
+          <li>
+            <Link href="/fetch-data" className="hover:underline">
+              Fetch Data
+            </Link>
           </li>
         </ul>
       </nav>
